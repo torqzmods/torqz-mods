@@ -1,63 +1,224 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html>
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Torqz Mods | Original BeamNG.drive mods</title>
-  <meta name="description" content="Torqz Mods builds original BeamNG.drive mods one feature at a time. See every project, its progress and the latest updates.">
-  <meta name="theme-color" content="#04070f">
-  <link rel="canonical" href="https://torqzmods.github.io/torqz-mods/">
-  <meta property="og:title" content="Torqz Mods | Original BeamNG.drive mods">
-  <meta property="og:description" content="Torqz Mods builds original BeamNG.drive mods one feature at a time. See every project, its progress and the latest updates.">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://torqzmods.github.io/torqz-mods/assets/brand/og-image.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Chakra+Petch:wght@500;600;700&display=swap">
-  <link rel="stylesheet" href="css/site.css">
+<title>website</title>
+<link rel="stylesheet" href="style.css">
 </head>
-<body data-page="home">
-  <div class="backdrop" aria-hidden="true"></div>
-  <header class="site-header" data-header></header>
-  <main id="main">
-    <section class="hero">
-      <div class="shell hero-grid">
-        <div class="hero-copy">
-          <h1>Original mods for BeamNG.drive</h1>
-          <p>Built one feature at a time, tested in-game, and shared while they grow. Every Torqz project lives here.</p>
-          <div class="actions">
-            <a class="btn primary" href="#mods">See the mods</a>
-            <a class="btn ghost" href="install.html">How to install</a>
-          </div>
-          <div class="hero-note"><span class="brand-mark"><img src="assets/brand/torqz-icon.svg" alt="" width="28" height="28"></span>Made by Torqz. Free to download when released.</div>
-        </div>
-        <div class="live glass" data-live></div>
-      </div>
-    </section>
+<body>
+<nav class="site-nav">
+  <a class="nav-logo" href="index.html">TORQZ</a>
 
-    <section class="section" id="mods">
-      <div class="shell">
-        <div class="section-head">
-          <h2>The garage</h2>
-          <p>Every Torqz mod, what it does and how far along it is.</p>
-        </div>
-        <div class="mod-grid" data-mods></div>
-      </div>
-    </section>
+  <div class="nav-center">
+    <div class="nav-links">
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
 
-    <section class="section" id="updates">
-      <div class="shell">
-        <div class="section-head">
-          <h2>Latest updates</h2>
-          <p>Short notes as new parts of each mod start working.</p>
+    <div class="nav-actions">
+      <a href="documentation.html">Documentation</a>
+<a href="#downloads">Download</a>
+    </div>
+  </div>
+</nav>
+<section class="hero">
+  <h1>Your drive,<br>remembered.</h1>
+  <p>BeamNG.drive mods by Torqz.</p>
+
+  <div class="hero-actions">
+    <a href="#mods">Explore mods →</a>
+    <a href="#showcase">See showcase</a>
+  </div>
+</section>
+<div class="mod-card garage-showcase" id="garage">
+  <div class="showcase-intro">
+    <div class="showcase-mark">TZ</div>
+    <small>TORQZ MODS</small>
+    <h2>Torqz<br>Garage</h2>
+    <p>Your cars keep their history.</p>
+    <div class="showcase-line"></div>
+    <div class="showcase-tags">
+      <span>Mileage & wear</span>
+      <span>Crash history</span>
+      <span>Spawn from garage</span>
+      <span>19 milestones</span>
+    </div>
+  </div>
+
+  <div class="garage-demo">
+    <input type="radio" name="garage-view" id="view-car" checked>
+    <input type="radio" name="garage-view" id="view-garage">
+    <input type="radio" name="garage-view" id="view-service">
+
+    <div class="demo-tabs">
+      <strong><span>TZ</span> Torqz Garage</strong>
+      <label for="view-car" data-tip="Track the car you're driving, including mileage, crashes, and condition.">This car</label>
+      <label for="view-garage" data-tip="See the cars you've saved and their driving history.">My garage</label>
+      <label for="view-service" data-tip="Check wear on parts and review your service history.">Service</label>
+    </div>
+
+    <div class="demo-screen">
+      <div class="screen-car">
+        <div class="car-banner">
+  <small>● Tracking</small>
+  <h3>Big Blue</h3>
+  <p>2019 Gavril D-Series D25 Lariat <span class="plate">TORQZ1</span></p>
+  <b>54 <span>mph</span></b>
+  <div class="speed-bar"><span></span></div>
+</div>
+        <div class="stat-row">
+          <div>Odometer<strong>85.8 mi</strong></div>
+          <div>Driving time<strong>1h 21m</strong></div>
+          <div>Top speed<strong>76 mph</strong></div>
+          <div>Milestones<strong>7 / 19</strong></div>
         </div>
-        <ol class="update-list" data-updates></ol>
+        <div class="crash-note">Unrepaired crash damage: about $900</div>
+        <div class="demo-box">
+          <h4>This drive</h4>
+          <p>Distance: <b>0.09 mi</b> &nbsp; Top speed: <b>54 mph</b> &nbsp; Crashes: <b>0</b></p>
+        </div>
+        <div class="demo-box">
+          <h4>Condition</h4>
+          <div class="condition">Engine oil <span style="--level:0%"></span> 0%</div>
+          <div class="condition">Tires <span style="--level:65%"></span> 65%</div>
+          <div class="condition">Brakes <span style="--level:79%"></span> 79%</div>
+        </div>
       </div>
-    </section>
-  </main>
-  <footer class="site-footer" data-footer></footer>
-  <script type="module" src="js/site.js"></script>
+
+      <div class="screen-garage">
+        <h3>My garage</h3>
+        <div class="garage-cars">
+          <div><strong>Rally Sunny</strong><p>2015 Hirochi Sunburst</p><small>8.4 mi · Good</small></div>
+          <div><strong>Big Blue</strong><p>2019 Gavril D-Series D25 Lariat</p><small>85.8 mi · Service now</small></div>
+        </div>
+        <p>Choose a car to view its history in the full mod.</p>
+      </div>
+
+      <div class="screen-service">
+        <h3>Service</h3>
+        <p>Big Blue</p>
+        <div class="demo-box">
+          <div class="condition">Engine oil <span style="--level:0%"></span> 0%</div>
+          <div class="condition">Tires <span style="--level:65%"></span> 65%</div>
+          <div class="condition">Brakes <span style="--level:79%"></span> 79%</div>
+          <div class="condition">Air filter <span style="--level:97%"></span> 97%</div>
+        </div>
+        <p>Service parts in-game to restore their condition.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<section class="dash-section" id="dash">
+  <h2>Torqz Dash</h2>
+  <p>Your whole drive, at a glance.</p>
+
+  <div class="dash-demo">
+    <input type="radio" name="dash-mode" id="dash-full" checked>
+    <input type="radio" name="dash-mode" id="dash-compact">
+    <input type="radio" name="dash-mode" id="dash-mini">
+    <div class="dash-scenes">
+  <button type="button" data-scene="normal" title="Normal driving at 74 mph">Normal drive</button>
+  <button type="button" data-scene="shift" title="High RPM and the shift light at 92 mph">Shift light</button>
+  <button type="button" data-scene="warning" title="Low fuel, high temperatures, and warning lights">Warnings</button>
+</div>
+    <div class="dash-header">
+      <strong><span>TZ</span> Torqz Dash</strong>
+      <span class="dash-unit">mph</span>
+      <div class="dash-modes">
+        <label for="dash-full" title="Show every gauge and trip information">Full</label>
+        <label for="dash-compact" title="Show the gauges without the trip row">Compact</label>
+        <label for="dash-mini" title="Show just speed, gear, and RPM">Mini</label>
+      </div>
+    </div>
+
+    <div class="dash-main">
+  <div class="dash-gear">GEAR <strong>5</strong></div>
+  <span class="dash-turn dash-turn-left" aria-label="Left turn signal">⬅</span>
+  <div class="dash-speed">74 <span>mph</span></div>
+  <span class="dash-turn dash-turn-right" aria-label="Right turn signal">➡</span>
+</div>
+
+    <div class="dash-rpm"><span></span></div>
+<div class="dash-rpm-scale">
+  <span>0</span><span>1</span><span>2</span><span>3</span>
+  <span>4</span><span>5</span><span>6</span>
+</div>
+<div class="dash-rpm-readout">
+  <span class="dash-rpm-label">4200 rpm</span>
+  <strong class="dash-shift-label">SHIFT</strong>
+</div>
+
+    <div class="dash-extra">
+      <div class="dash-fuel">
+  FUEL
+  <div class="fuel-meter"><span></span></div>
+  <strong>62%</strong>
+</div>
+      <div>COOLANT <strong>198°F</strong></div>
+      <div>OIL <strong>219°F</strong></div>
+    </div>
+
+    <div class="dash-lights">
+  <span class="light-headlamp">D☰</span>
+  <span class="light-highbeam">HI</span>
+  <span class="light-parking">P</span>
+  <span class="light-fuel">▣</span>
+  <span class="light-engine">⚙</span>
+  <span class="light-abs">ABS</span>
+  <span>TC</span>
+  <span>ESC</span>
+</div>
+
+    <div class="dash-trip">
+      <div>TRIP <strong>0.01 mi</strong></div>
+      <div>TIME <strong>0:00</strong></div>
+      <div>AVERAGE <strong>0 mph</strong></div>
+      <div>TOP <strong>74 mph</strong></div>
+    </div>
+  </div>
+</section>
 </body>
+<script>
+  const dashDemo = document.querySelector(".dash-demo");
+
+  const dashScenes = {
+    normal: {
+      gear: "5", speed: "74", rpm: "4200",
+      fuel: "62%", coolant: "198°F", oil: "219°F",
+      top: "74 mph", bar: "62%"
+    },
+    shift: {
+      gear: "3", speed: "92", rpm: "6450",
+      fuel: "62%", coolant: "198°F", oil: "219°F",
+      top: "92 mph", bar: "94%"
+    },
+    warning: {
+      gear: "R", speed: "3", rpm: "900",
+      fuel: "7%", coolant: "250°F", oil: "275°F",
+      top: "92 mph", bar: "14%"
+    }
+  };
+
+  document.querySelectorAll(".dash-scenes button").forEach((button) => {
+    button.addEventListener("click", () => {
+      const scene = dashScenes[button.dataset.scene];
+      dashDemo.dataset.scene = button.dataset.scene;
+
+      document.querySelector(".dash-gear strong").textContent = scene.gear;
+      document.querySelector(".dash-speed").innerHTML =
+        scene.speed + " <span>mph</span>";
+      document.querySelector(".dash-rpm-label").textContent =
+        scene.rpm + " rpm";
+      document.querySelector(".dash-rpm span").style.width = scene.bar;
+
+      const extraValues = document.querySelectorAll(".dash-extra strong");
+      extraValues[0].textContent = scene.fuel;
+      document.querySelector(".fuel-meter span").style.width = scene.fuel;
+      extraValues[1].textContent = scene.coolant;
+      extraValues[2].textContent = scene.oil;
+
+      document.querySelector(".dash-trip div:last-child strong").textContent =
+        scene.top;
+    });
+  });
+</script>
 </html>
